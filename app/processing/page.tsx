@@ -7,7 +7,7 @@ export default function ProcessingPage() {
   const { state, triggerAutoHeal } = useApp();
 
   return (
-    <main className="p-8 max-w-2xl mx-auto space-y-6">
+    <main className="p-4 sm:p-8 max-w-2xl mx-auto space-y-6">
       <div className="border-b pb-4">
         <span className="text-xs font-semibold uppercase tracking-wide text-amber-600">Step 3 of 4</span>
         <h1 className="text-3xl font-bold mt-1">Processing Payment</h1>
@@ -26,7 +26,7 @@ export default function ProcessingPage() {
         </div>
       </div>
 
-      <div className="flex justify-between items-center pt-2">
+      <div className="flex flex-col sm:flex-row gap-3 sm:justify-between sm:items-center pt-2">
         <Link href="/pay">
           <button className="bg-gray-100 text-gray-700 px-4 py-2 rounded-md font-medium hover:bg-gray-200">
             ← Retry Payment

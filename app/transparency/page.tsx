@@ -7,12 +7,12 @@ export default function TransparencyPage() {
   const { resetFlow } = useApp();
 
   return (
-    <main className="p-8 max-w-2xl mx-auto space-y-6">
+    <main className="p-4 sm:p-8 max-w-2xl mx-auto space-y-6">
       <div className="border-b pb-4">
         <h1 className="text-3xl font-bold">System Architecture & Transparency</h1>
       </div>
 
-      <div className="grid grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div className="border rounded-lg p-5 bg-emerald-50/50 border-emerald-200">
           <h3 className="font-bold text-emerald-900 mb-2">What is Real</h3>
           <ul className="text-sm text-emerald-800 space-y-1 list-disc pl-4">

@@ -7,7 +7,7 @@ export default function ResolvedPage() {
   const { state } = useApp();
 
   return (
-    <main className="p-8 max-w-2xl mx-auto space-y-6">
+    <main className="p-4 sm:p-8 max-w-2xl mx-auto space-y-6">
       <div className="border-b pb-4">
         <span className="text-xs font-semibold uppercase tracking-wide text-green-600">Step 4 of 4</span>
         <h1 className="text-3xl font-bold mt-1">Application Resolved</h1>
