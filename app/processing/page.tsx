@@ -19,7 +19,7 @@ export default function ProcessingPage() {
           <h2 className="font-bold text-lg">System Out of Sync (Glitch State)</h2>
         </div>
         <p className="text-sm text-amber-900">
-          Payment complete, but the central Parivahan database hasn't acknowledged the transaction yet.
+          Payment complete, but the central Parivahan database hasn&apos;t acknowledged the transaction yet.
         </p>
         <div className="text-xs bg-amber-100 p-3 rounded font-mono text-amber-900 mt-2">
           Active Failure Flag: <b>{state.failureMode || 'NONE'}</b>
